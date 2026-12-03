@@ -11,7 +11,7 @@ The notebooks were prepared by Nnaemeka Ohamadike. Each includes short explanati
 | [2. Bias and WEAT](<Lesson_2_Bias_and_WEAT.ipynb>) | Explore real word vectors, construct a gender axis, plot occupation scores and compare two word lists with the Word Embedding Association Test (WEAT). | Use the same embedding and occupations to examine Black and White associations. |
 | [3. Preparing data for training](<Lesson_3_Preparing_data_for_training.ipynb>) | Inspect a collection of quotations, clean the text, join recurring phrases and add speaker labels. | Prepare a small extract from Quotebank and save it for the next lesson. |
 | [4. Training an embedding model](<Lesson_4_Training_an_embedding_model.ipynb>) | Train Word2Vec on vaccination quotations, continue training on the COVID-19 collection and save the vectors. | Train a model on your prepared Quotebank data and explore word neighbours. |
-| [5. Creating speakers](<Lesson_5_Creating_the_vaccination_speakers.ipynb>) | Create a speaker landscape, add recorded race and nationality labels, and compare groups and topics. | Map your Quotebank speakers using name-based gender estimates. |
+| [5. Creating the speaker landscape](<Lesson_5_Creating_the_speaker_landscape.ipynb>) | Create a speaker landscape, add recorded race and nationality labels, and compare groups and topics. | Map your Quotebank speakers using name-based gender estimates. |
 
 Lesson 2 uses a pretrained South African news embedding. Lessons 3–5 offer two routes: demonstrations using the vaccination study files, and exercises using public Quotebank data. **You do not need the vaccination files to complete the exercises.**
 
